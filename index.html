@@ -539,6 +539,20 @@
   .juku-apply{margin-top:28px;text-align:center;color:var(--ink-2);font-size:.94rem}
   .juku-apply a{color:var(--orange);font-weight:700}
   @media(max-width:900px){.juku-grid{grid-template-columns:1fr}}
+
+  /* ---------- 冒険の書 冊子の位置づけ ---------- */
+  .book-note{display:flex;gap:16px;background:var(--paper);border:2px solid var(--line);border-radius:18px;padding:22px 24px;margin-top:22px;box-shadow:var(--shadow)}
+  .book-note .bn-ic{flex:0 0 46px;height:46px;border-radius:14px;background:var(--peach);color:var(--orange);display:flex;align-items:center;justify-content:center}
+  .book-note .bn-ic svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+  .book-note h4{font-size:1.06rem;color:var(--ink);margin-bottom:6px}
+  .book-note p{font-size:.92rem;color:var(--ink-2);line-height:1.8}
+  .book-note p b{color:var(--ink);font-weight:700}
+  /* ---------- 幸せ拡大（会員拡大ダッシュボード） ---------- */
+  .spread-card{margin-top:20px;background:linear-gradient(135deg,#FFF3D6,#FFE3AE);border:2px solid var(--gold);border-radius:22px;padding:32px 30px;box-shadow:var(--shadow);text-align:center}
+  .spread-card .sc-ic{width:56px;height:56px;margin:0 auto 16px;border-radius:16px;background:#fff;color:var(--orange);display:flex;align-items:center;justify-content:center}
+  .spread-card .sc-ic svg{width:32px;height:32px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+  .spread-card h3{font-size:1.3rem;color:var(--ink);margin-bottom:10px}
+  .spread-card p{color:var(--ink-2);font-size:.96rem;line-height:1.85;max-width:600px;margin:0 auto 22px}
 </style>
 </head>
 <body>
@@ -757,9 +771,14 @@
     <div class="sub-h" id="hajimete-support">困ったときは<span class="en">Support</span></div>
     <div class="next-card">
       <h3>そばに、頼れる人がいます。</h3>
-      <p>分からないこと・不安なことは、気軽にご相談ください。一人で抱え込まなくて大丈夫です。</p>
-      <div class="next-contact">毎週金曜のモーニングセミナー会場（マロウドイン八王子）で、役員にお気軽にお声がけください。<br>メールでのお問い合わせは、公式サイトのフォームから承ります。</div>
-      <div class="next-cta"><a href="https://rinri802.org/contact" target="_blank" rel="noopener" class="btn btn-light">お問い合わせフォーム →</a><a href="#bouken" class="btn" style="background:transparent;color:#FFEFD2;border:2px solid rgba(255,255,255,.4)">冒険の書を開く →</a></div>
+      <p>分からないこと・不安なことは、下記のいずれかへ気軽にご相談ください。一人で抱え込まなくて大丈夫です。</p>
+      <div class="next-contact" style="text-align:left">
+        <div class="contactline"><b>会長</b>　坂本 兼一<br><span class="cd">090-6290-2038 ／ k.sakamoto@tamaacct.com</span></div>
+        <div class="contactline"><b>専任幹事</b>　石原 堅<br><span class="cd">080-5379-6197 ／ b-leadership@ymail.ne.jp</span></div>
+        <div class="contactline"><b>事務長</b>　上田 豊<br><span class="cd">03-5989-1798 ／ ueda@hacom.jp</span></div>
+      </div>
+      <p style="color:#E7CFA8;font-size:.86rem;max-width:520px;margin:2px auto 0">日々の運営のご相談は専任幹事、会費・手続きは事務長へ。迷ったら、どなたでも大丈夫です。</p>
+      <div class="next-cta"><a href="#bouken" class="btn btn-light">冒険の書を開く →</a></div>
     </div>
   </div>
 </section>
@@ -850,9 +869,17 @@
 <section id="bouken" class="bouken">
   <div class="wrap reveal">
     <hr class="rule-h">
-    <div class="sec-label"><span class="sec-kanji">冒険の書</span><span class="sec-en">Practice Journal</span></div>
+    <div class="sec-label"><span class="sec-kanji">冒険の書</span><span class="sec-en">Digital Journal</span></div>
     <h2 class="sec-title">実践を、一日ずつ書き留める</h2>
-    <p class="sec-intro">この冒険の書は、あなたの実践の旅を記録する場です。まず<b>「旅の目的」</b>——なぜ入会したのかを書き留め、そこから日々の実践を積み重ねていきます。記録はこの端末に保存され、他の方には共有されません。</p>
+    <p class="sec-intro">冊子『冒険の書』にある実践を、ここで記録していきます。まず<b>「旅の目的」</b>を書き留め、そこから日々の実践を一日ずつ。記録はこの端末に保存され、他の方には共有されません。</p>
+
+    <div class="book-note">
+      <div class="bn-ic"><svg viewBox="0 0 24 24"><path d="M12 6.5v14"/><path d="M4 5.5A2.5 2.5 0 016.5 3H12v14H6.5A2.5 2.5 0 004 19.5z"/><path d="M20 5.5A2.5 2.5 0 0017.5 3H12v14h5.5a2.5 2.5 0 012.5 2.5z"/></svg></div>
+      <div>
+        <h4>『冒険の書』は、入会時にお渡しする冊子です</h4>
+        <p>東京都倫理法人会 定着委員会が作成した、実践の旅のガイドブック。「旅の目的」から「100日実践」まで、学びと実践の道すじがまとめられています。<b>このページは、その冊子のワークシートを、いつでも記録・継続できるようにしたデジタル版</b>です。まずは冊子を手元に、ここで日々の歩みを書き留めていきましょう。</p>
+      </div>
+    </div>
 
     <div class="purpose-card">
       <!-- 未記入のとき -->
@@ -987,6 +1014,13 @@
         <ul><li>モーニングセミナー委員会</li><li>朝礼委員会</li></ul>
         <p style="font-size:.82rem;color:var(--ink-2);margin-top:12px">※上記は必置の委員会です。八王子で実際に活動している委員会は担当にご確認のうえ、順次掲載します。</p>
       </div>
+    </div>
+
+    <div class="spread-card">
+      <div class="sc-ic"><svg viewBox="0 0 24 24"><path d="M12 20.5s-6.5-4.2-9-8.1C1 9.2 2.7 6 6 6c2 0 3.2 1.4 3.7 2.4C10.8 7.4 12 6 14 6c3.3 0 5 3.2 3 6.4-2.5 3.9-9 8.1-9 8.1z"/><path d="M16.5 9.5l1.6 1.6 3-3"/></svg></div>
+      <h3>大切な人に、実践を届ける</h3>
+      <p>倫理の実践で、自分が変わっていく——その手応えを感じたら、「この人にも実践してほしい」と思う顔が浮かぶはずです。その大切な知り合いの名前を、ダッシュボードに書き留めましょう。名前を書くことが、幸せ拡大のはじめの一歩です。</p>
+      <a href="https://utage-system.com/p/dPBsaM1azxXd" target="_blank" rel="noopener" class="btn btn-primary">会員拡大ダッシュボードを開く →</a>
     </div>
   </div>
 </section>
