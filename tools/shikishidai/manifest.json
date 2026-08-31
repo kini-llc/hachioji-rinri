@@ -1,0 +1,16 @@
+{
+  "name": "式次第メーカー｜八王子市倫理法人会",
+  "short_name": "式次第",
+  "description": "経営者モーニングセミナーの縦書き式次第を作成・投影・印刷・PPTX書き出し",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#fbfaf6",
+  "theme_color": "#1f3864",
+  "lang": "ja",
+  "icons": [
+    { "src": "./icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
